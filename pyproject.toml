@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatgpt-dots"
+version = "0.1.0"
+description = "Always-on AI agents that own a goal and keep working until it's done."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+dots = "dots.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
